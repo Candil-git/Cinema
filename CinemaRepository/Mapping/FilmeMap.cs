@@ -10,17 +10,10 @@ namespace CinemaRepository.Mapping
         {
             builder.ToTable("Filme");
             builder.HasKey(x => x.Id);
-            builder.Property(x => x.Nome)                
-                .IsRequired(true)
-                .HasMaxLength(50);
-            builder.Property(x => x.Classificacao)
-                .IsRequired(false)
-                .HasMaxLength(20);
-            builder.HasOne(x => x.Genero) // relacionamento com genero
-                .WithMany()
-                .IsRequired(true);
-            builder.Property(x => x.Duracao)
-                .HasDefaultValue(120);
+            builder.Property(x => x.Nome).IsRequired(true).HasMaxLength(50);
+            builder.Property(x => x.Classificacao).IsRequired(false).HasMaxLength(20);
+            builder.HasOne(x => x.Genero).WithMany().IsRequired(true); // relacionamento com genero.WithMany()
+            builder.Property(x => x.Duracao).HasDefaultValue(120);
         }
     }
 }

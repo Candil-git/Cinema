@@ -7,7 +7,7 @@ namespace CinemaService.Validators
     {
         public FilmeValidator()
         {
-            RuleFor(melancia => melancia.Nome)
+            RuleFor(g => g.Nome)
                .NotEmpty().WithMessage("Nome deve ser informado!")
                .NotNull().WithMessage("nome deve ser informado!")
                .Length(5, 50).WithMessage("Nome deve conter entre 5 e 50 caracteres!");

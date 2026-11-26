@@ -8,14 +8,9 @@ namespace CinemaRepository.Mapping
     {
         public void Configure(EntityTypeBuilder<Genero> builder)
         {
-            builder.ToTable("Melancia");
-            //builder.ToTable("Genero");
+            builder.ToTable("Genero");
             builder.HasKey(x => x.Id);
-            builder.Property(x => x.Nome)
-                .HasColumnName("NomeDoGenero")
-                .IsRequired(true)
-                .HasMaxLength(50);
-                
+            builder.Property(x => x.Nome).HasColumnName("NomeDoGenero").IsRequired(true).HasMaxLength(50);
         }
     }
 }

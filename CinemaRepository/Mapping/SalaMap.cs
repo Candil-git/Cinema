@@ -15,7 +15,6 @@ namespace CinemaRepository.Mapping
                 builder.Property(x => x.Capacidade);
                 builder.Property(x => x.Fileiras);
                 builder.Property(x => x.Assentos);
-
             }
         }
     }

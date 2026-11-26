@@ -4,7 +4,6 @@ namespace CinemaDomain
 {
     public class IngressoItem : BaseEntity
     {
-
         public Ingresso Ingresso { get; set; }
 
         public int Assento { get; set; }

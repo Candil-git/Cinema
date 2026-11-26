@@ -54,7 +54,6 @@
             tabPageCadastro.Controls.Add(nudAssentos);
             tabPageCadastro.Controls.Add(nudFileiras);
             tabPageCadastro.Controls.Add(nudCapacidade);
-            tabPageCadastro.Size = new Size(486, 305);
             tabPageCadastro.Controls.SetChildIndex(nudCapacidade, 0);
             tabPageCadastro.Controls.SetChildIndex(txtId, 0);
             tabPageCadastro.Controls.SetChildIndex(nudFileiras, 0);
@@ -64,10 +63,6 @@
             tabPageCadastro.Controls.SetChildIndex(materialLabel2, 0);
             tabPageCadastro.Controls.SetChildIndex(materialLabel4, 0);
             tabPageCadastro.Controls.SetChildIndex(materialLabel3, 0);
-            // 
-            // tabControlCadastro
-            // 
-            tabControlCadastro.Size = new Size(494, 333);
             // 
             // nudCapacidade
             // 
@@ -167,9 +162,8 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(500, 400);
             Location = new Point(0, 0);
-            MinimumSize = new Size(500, 400);
             Name = "CadastroSala";
-            Text = "CadastroSala";
+            Text = "Cadastro Sala";
             tabPageCadastro.ResumeLayout(false);
             tabPageCadastro.PerformLayout();
             tabControlCadastro.ResumeLayout(false);

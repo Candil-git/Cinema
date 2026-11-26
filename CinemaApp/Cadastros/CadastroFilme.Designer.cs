@@ -180,7 +180,8 @@
             ClientSize = new Size(569, 435);
             Location = new Point(0, 0);
             Name = "CadastroFilme";
-            Text = "CadastroFilme";
+            Text = "Cadastro Filme";
+            Load += CadastroFilme_Load;
             tabPageCadastro.ResumeLayout(false);
             tabPageCadastro.PerformLayout();
             tabControlCadastro.ResumeLayout(false);

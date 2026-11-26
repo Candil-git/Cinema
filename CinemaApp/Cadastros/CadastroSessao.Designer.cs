@@ -200,7 +200,7 @@
             ClientSize = new Size(500, 439);
             Location = new Point(0, 0);
             Name = "CadastroSessao";
-            Text = "CadastroSessao";
+            Text = "Cadastro Sessao";
             tabPageCadastro.ResumeLayout(false);
             tabPageCadastro.PerformLayout();
             tabControlCadastro.ResumeLayout(false);

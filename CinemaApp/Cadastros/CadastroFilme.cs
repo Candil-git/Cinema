@@ -104,5 +104,10 @@ namespace CinemaApp.Cadastros
             txtId.Text = filme.Id.ToString();
             PreencheTela(filme);
         }
+
+        private void CadastroFilme_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

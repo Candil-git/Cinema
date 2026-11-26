@@ -33,6 +33,7 @@
             txtValorTotal = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             dataGridViewIngressos = new DataGridView();
             groupBox1 = new GroupBox();
+            cboFilme = new ReaLTaiizor.Controls.MaterialComboBox();
             txtClassificacao = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             txtDataFilme = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             cboSessao = new ReaLTaiizor.Controls.MaterialComboBox();
@@ -40,7 +41,6 @@
             txtQuantidade = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             btnAdicionar = new ReaLTaiizor.Controls.MaterialButton();
             btnRemover = new ReaLTaiizor.Controls.MaterialButton();
-            cboFilme = new ReaLTaiizor.Controls.MaterialComboBox();
             tabPageCadastro.SuspendLayout();
             tabControlCadastro.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewIngressos).BeginInit();
@@ -51,8 +51,8 @@
             // 
             tabPageCadastro.Controls.Add(btnRemover);
             tabPageCadastro.Controls.Add(btnAdicionar);
-            tabPageCadastro.Controls.Add(txtDataCompra);
             tabPageCadastro.Controls.Add(txtQuantidade);
+            tabPageCadastro.Controls.Add(txtDataCompra);
             tabPageCadastro.Controls.Add(groupBox1);
             tabPageCadastro.Controls.Add(dataGridViewIngressos);
             tabPageCadastro.Controls.Add(txtValorTotal);
@@ -181,6 +181,29 @@
             groupBox1.TabIndex = 15;
             groupBox1.TabStop = false;
             groupBox1.Text = "..:: Dados da Sessão ::..";
+            // 
+            // cboFilme
+            // 
+            cboFilme.AutoResize = false;
+            cboFilme.BackColor = Color.FromArgb(255, 255, 255);
+            cboFilme.Depth = 0;
+            cboFilme.DrawMode = DrawMode.OwnerDrawVariable;
+            cboFilme.DropDownHeight = 174;
+            cboFilme.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboFilme.DropDownWidth = 121;
+            cboFilme.Font = new Font("Microsoft Sans Serif", 14F, FontStyle.Bold, GraphicsUnit.Pixel);
+            cboFilme.ForeColor = Color.FromArgb(222, 0, 0, 0);
+            cboFilme.FormattingEnabled = true;
+            cboFilme.Hint = "Filme";
+            cboFilme.IntegralHeight = false;
+            cboFilme.ItemHeight = 43;
+            cboFilme.Location = new Point(6, 30);
+            cboFilme.MaxDropDownItems = 4;
+            cboFilme.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
+            cboFilme.Name = "cboFilme";
+            cboFilme.Size = new Size(352, 49);
+            cboFilme.StartIndex = 0;
+            cboFilme.TabIndex = 18;
             // 
             // txtClassificacao
             // 
@@ -370,29 +393,6 @@
             btnRemover.UseAccentColor = false;
             btnRemover.UseVisualStyleBackColor = true;
             // 
-            // cboFilme
-            // 
-            cboFilme.AutoResize = false;
-            cboFilme.BackColor = Color.FromArgb(255, 255, 255);
-            cboFilme.Depth = 0;
-            cboFilme.DrawMode = DrawMode.OwnerDrawVariable;
-            cboFilme.DropDownHeight = 174;
-            cboFilme.DropDownStyle = ComboBoxStyle.DropDownList;
-            cboFilme.DropDownWidth = 121;
-            cboFilme.Font = new Font("Microsoft Sans Serif", 14F, FontStyle.Bold, GraphicsUnit.Pixel);
-            cboFilme.ForeColor = Color.FromArgb(222, 0, 0, 0);
-            cboFilme.FormattingEnabled = true;
-            cboFilme.Hint = "Filme";
-            cboFilme.IntegralHeight = false;
-            cboFilme.ItemHeight = 43;
-            cboFilme.Location = new Point(6, 30);
-            cboFilme.MaxDropDownItems = 4;
-            cboFilme.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
-            cboFilme.Name = "cboFilme";
-            cboFilme.Size = new Size(352, 49);
-            cboFilme.StartIndex = 0;
-            cboFilme.TabIndex = 18;
-            // 
             // CadastroIngresso
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -402,7 +402,7 @@
             MaximumSize = new Size(650, 600);
             MinimumSize = new Size(650, 600);
             Name = "CadastroIngresso";
-            Text = "CadastroIngresso";
+            Text = "Cadastro Ingresso";
             tabPageCadastro.ResumeLayout(false);
             tabPageCadastro.PerformLayout();
             tabControlCadastro.ResumeLayout(false);

@@ -36,8 +36,13 @@
             // tabPageCadastro
             // 
             tabPageCadastro.Controls.Add(txtNome);
+            tabPageCadastro.Size = new Size(509, 317);
             tabPageCadastro.Controls.SetChildIndex(txtId, 0);
             tabPageCadastro.Controls.SetChildIndex(txtNome, 0);
+            // 
+            // tabControlCadastro
+            // 
+            tabControlCadastro.Size = new Size(517, 345);
             // 
             // txtNome
             // 
@@ -77,7 +82,7 @@
             ClientSize = new Size(523, 412);
             Location = new Point(0, 0);
             Name = "CadastroGenero";
-            Text = "CadastroGenero";
+            Text = "Cadastro Genero";
             tabPageCadastro.ResumeLayout(false);
             tabControlCadastro.ResumeLayout(false);
             ResumeLayout(false);
