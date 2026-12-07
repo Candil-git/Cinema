@@ -45,8 +45,27 @@ namespace CinemaApp.Cadastros
         private void PreencheObjeto(Sessao sessao)
         {
             //_generoService.ReadById<Genero>((int)cboGenero.SelectedValue);
-            sessao.Filme =  _filmeService.ReadById<Filme>((int)cboFilme.SelectedValue);
-            sessao.Sala = _salaService.ReadById<Sala>((int)cboSala.SelectedValue);
+
+            //Correção: Quando o combobox de filme estava vazio, ele não retornava as validações
+            if(cboFilme.SelectedValue == null)
+            {
+                sessao.Filme = null;
+            }
+            else
+            {
+                sessao.Filme = _filmeService.ReadById<Filme>((int)cboFilme.SelectedValue);
+            }
+
+            //Correção: Quando o combobox de sala estava vazio, ele não retornava as validações
+            if (cboSala.SelectedValue == null)
+            {
+                sessao.Sala = null;
+            }
+            else
+            {
+                sessao.Sala = _salaService.ReadById<Sala>((int)cboSala.SelectedValue);
+            }
+
             sessao.Data = dtpData.Value.Date;
             sessao.Data += dtpHora.Value.TimeOfDay;
             decimal.TryParse(txtPreco.Text, out decimal preco);

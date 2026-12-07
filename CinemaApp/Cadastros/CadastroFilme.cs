@@ -34,8 +34,17 @@ namespace CinemaApp.Cadastros
         private void PreencheObjeto(Filme filme)
         {
             filme.Nome = txtNome.Text;
-            filme.Classificacao = cboClassificacao.SelectedItem?.ToString();
-            filme.Genero = _generoService.ReadById<Genero>((int)cboGenero.SelectedValue);
+            filme.Classificacao = cboClassificacao.Text;
+
+            if (cboGenero.SelectedValue == null)
+            {
+                filme.Genero = null;
+            }
+            else
+            {
+                filme.Genero = _generoService.ReadById<Genero>((int)cboGenero.SelectedValue);
+            }
+
             filme.Duracao = Convert.ToInt32(numDuracao.Value);
         }
 
